@@ -1,0 +1,170 @@
+/* Reset & Base */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", sans-serif;
+}
+
+body {
+  background: #f8fafc;
+  color: #1f2937;
+}
+
+/* Container */
+.container {
+  max-width: 1000px;
+  margin: auto;
+  padding: 20px;
+}
+
+/* Fullscreen Banner */
+.banner-full {
+  position: relative;
+  width: 100%;
+  height: 100vh;
+  overflow: hidden;
+}
+
+.banner-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  filter: brightness(0.6);
+}
+
+.hero-card-overlay {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  text-align: center;
+  color: #f8fafc;
+}
+
+.profile-img {
+  width: 140px;
+  height: 140px;
+  border-radius: 50%;
+  border: 4px solid #6366f1;
+  margin-bottom: 15px;
+  object-fit: cover;
+  transition: transform 0.5s ease;
+}
+
+.profile-img:hover {
+  transform: scale(1.05);
+}
+
+.hero-card-overlay h1 {
+  font-size: 3rem;
+  margin-bottom: 10px;
+}
+
+.hero-card-overlay h2 {
+  font-size: 1.5rem;
+  color: #818cf8;
+  margin-bottom: 15px;
+}
+
+.location, .contact {
+  margin-bottom: 8px;
+}
+
+.links a {
+  margin: 0 10px;
+  color: #6366f1;
+  text-decoration: none;
+  font-weight: bold;
+  transition: color 0.3s;
+}
+
+.links a:hover {
+  color: #818cf8;
+}
+
+/* Sections */
+section {
+  margin: 50px 0;
+}
+
+section h3 {
+  font-size: 1.8rem;
+  border-left: 5px solid #6366f1;
+  padding-left: 10px;
+  margin-bottom: 15px;
+}
+
+/* Cards */
+.card {
+  background: #ffffff;
+  padding: 20px;
+  border-radius: 14px;
+  margin-bottom: 20px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 20px 40px rgba(0,0,0,0.2);
+}
+
+.card h4 {
+  color: #6366f1;
+  margin-bottom: 8px;
+}
+
+.card .tech {
+  font-size: 0.9rem;
+  color: #4b5563;
+}
+
+/* Education Grid */
+.edu-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 20px;
+}
+
+.edu-card {
+  background: #ffffff;
+  padding: 15px;
+  border-radius: 14px;
+  text-align: center;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+}
+
+/* Skills Detailed */
+.skills-detailed p {
+  background: #e0e7ff;
+  padding: 8px 12px;
+  border-radius: 12px;
+  color: #4338ca;
+  margin-bottom: 8px;
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  margin: 50px 0;
+  color: #6b7280;
+  font-size: 0.9rem;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .hero-card-overlay h1 {
+    font-size: 2rem;
+  }
+  .hero-card-overlay h2 {
+    font-size: 1.2rem;
+  }
+  .profile-img {
+    width: 120px;
+    height: 120px;
+  }
+  .skills-detailed p {
+    font-size: 0.9rem;
+  }
+}
